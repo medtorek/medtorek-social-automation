@@ -1,0 +1,23 @@
+{
+  "pmid": "43105081",
+  "doi": "10.1002/snz2.70094",
+  "title": "Federated Learning-Based Privacy-Preserving Healthcare Prediction Using Multimodal Transformer Networks.",
+  "abstract": "The growing accessibility of multimodal healthcare data through electronic health records (EHRs), medical images, and physiological signals has opened up new possibilities for artificial intelligence (AI)-based clinical decision support systems. The use of centralized deep learning (DL) methods creates significant problems because they compromise patient privacy and data protection and fail to meet required compliance standards when sensitive medical information is exchanged between different healthcare facilities. The study introduces a federated multimodal transformer framework for privacy-preserving healthcare prediction using federated learning (FL) and modality-specific transformer encoders. The system uses modality-specific transformer encoders to obtain contextual information from three types of data sources, which include structured clinical/tabular data, chest X-ray images, and ECG signals. The modality-adaptive attention calibration (MAAC) system uses reliable data from different modalities to assess their current value. The hierarchical attention fusion (HAF) module creates a multimodal representation through its ability to handle both intramodal and intermodal relationships. The self-improved secant optimization algorithm enables fusion and classification layer optimization through its ability to create stable convergence patterns across different federated systems. The proposed framework achieves 99%-100% global accuracy, 96%-97% precision, 96% recall, 95%-96% F1-score, 97%-98% specificity, and an area under the curve (AUC) of 0.98, while also demonstrating faster convergence and reduced communication rounds during federated training. The results demonstrate that the proposed framework functions as an effective solution that scales up to handle privacy-preserving multimodal healthcare prediction needs within distributed clinical settings.",
+  "journal": "Journal of the Royal Society of New Zealand",
+  "pub_year": "2027",
+  "published": "2026-11-26",
+  "url": "https://doi.org/10.1002/snz2.70094",
+  "copy": {
+    "x": "Nuevo marco de aprendizaje federado multimodal para predicción clínica preservando la privacidad. Se observa alta precisión métrica simulada, pero requiere validación en práctica clínica real\nhttps://doi.org/10.1002/snz2.70094",
+    "linkedin": "Se presenta un marco de aprendizaje federado y transformadores multimodales para integrar registros clínicos, imágenes y señales fisiológicas manteniendo la privacidad de los datos. El estudio reporta un rendimiento elevado en métricas globales de clasificación en entornos distribuidos. Sin embargo, una limitación importante es que los resultados provienen de modelos computacionales y se requiere validación prospectiva en escenarios clínicos reales antes de su aplicación generalizada. Más detalles en:\nhttps://doi.org/10.1002/snz2.70094",
+    "instagram": "Investigación sobre un sistema de aprendizaje federado con transformadores multimodales para análisis clínico que protege la privacidad de los pacientes. El trabajo describe alta eficiencia en convergencia y métricas de desempeño computacional. Como limitación, el estudio se enfoca en desarrollo metodológico y carece de validación clínica en poblaciones diversas. Lee más sobre este artículo en el DOI mencionado en la descripción:\nhttps://doi.org/10.1002/snz2.70094",
+    "visual_title": "Aprendizaje federado multimodal en salud",
+    "visual_subtitle": "Privacidad y predicción clínica"
+  },
+  "images": {
+    "twitter": "2026-12-06-x.png",
+    "linkedin": "2026-12-06-x.png",
+    "instagram": "2026-12-06-instagram.png"
+  },
+  "posted": {}
+}
