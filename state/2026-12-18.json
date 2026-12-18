@@ -1,0 +1,23 @@
+{
+  "pmid": "43203154",
+  "doi": "10.1080/10872981.2026.2697098",
+  "title": "Performance of large language models on brazil's medical licensing examination: an evaluation using the revalida exam.",
+  "abstract": "Large Language Models (LLMs) have rapidly expanded access to medical information, raising important questions for medical education and assessment. While previous studies have demonstrated strong LLM performance on medical examinations, evidence from public healthcare systems with distinct regulatory and clinical frameworks remains limited. No study has systematically evaluated LLM performance on Brazil's national medical licensing examination, the Revalida, which is closely aligned with the principles of the Unified Health System (Sistema Único de Saúde, SUS). We evaluated six state-of-the-art LLMs, including Gemini 2.5 Pro, Claude 3.5 Sonnet, and ChatGPT-4o, on the 2025 Revalida examination. The analysis included the objective multiple-choice component (P1), comprising 97 valid questions after exclusion of three annulled items, and the 50-point discursive component (P2), independently scored by two trained human raters. Responses were generated under standardized conditions and scored according to the official answer key. Accuracy, discursive scores, and combined totals were compared with the official passing threshold. All six models achieved the official Revalida passing threshold on the combined P1 and P2 score. Objective accuracy ranged from 86.6% to 96.9%, with Gemini 2.5 Pro achieving the highest performance. Discursive scores ranged from 37.0 to 45.5 points, with Claude 3.5 Sonnet obtaining the highest score. Combined totals ranged from 124.1 to 135.5 points, with Gemini 2.5 Pro achieving the highest overall result. Significant performance differences were observed between selected model pairs. LLMs consistently demonstrated strong performance across clinical, epidemiological, and healthcare-system-oriented questions. All evaluated LLMs achieved passing performance on Brazil's national medical licensing examination. These findings highlight the need for medical education to emphasize critical thinking, clinical judgment, and responsible evaluation of AI-generated information.",
+  "journal": "Medical education online",
+  "pub_year": "2027",
+  "published": "2026-12-17",
+  "url": "https://doi.org/10.1080/10872981.2026.2697098",
+  "copy": {
+    "x": "Modelos de lenguaje superaron el examen Revalida en Brasil, aunque se requieren estudios sobre su aplicación clínica real\nhttps://doi.org/10.1080/10872981.2026.2697098",
+    "linkedin": "Un estudio evaluó el desempeño de seis modelos de lenguaje avanzados en el examen nacional de licenciamiento médico de Brasil (Revalida), abarcando componentes objetivos y discursivos. Los resultados mostraron que todos los modelos evaluados alcanzaron el puntaje oficial de aprobación en las pruebas combinadas. Sin embargo, el estudio no evaluó la aplicación clínica en entornos reales con pacientes, por lo que se destaca la necesidad de fomentar el juicio clínico crítico frente a estas tecnologías. DOI:\nhttps://doi.org/10.1080/10872981.2026.2697098",
+    "instagram": "Investigadores evaluaron cómo varios modelos de lenguaje avanzado responden al examen de licenciamiento médico Revalida en Brasil. Los hallazgos indican que todos los modelos analizados alcanzaron el umbral de aprobación oficial en las evaluaciones objetivas y discursivas. No obstante, la investigación tiene limitaciones metodológicas al no evaluar su desempeño en la práctica clínica directa con pacientes. Lee el DOI en la descripción para más detalles\nhttps://doi.org/10.1080/10872981.2026.2697098",
+    "visual_title": "Modelos de Lenguaje en Exámenes Médicos",
+    "visual_subtitle": "Evaluación en pruebas de licenciamiento"
+  },
+  "images": {
+    "twitter": "2026-12-18-x.png",
+    "linkedin": "2026-12-18-x.png",
+    "instagram": "2026-12-18-instagram.png"
+  },
+  "posted": {}
+}
